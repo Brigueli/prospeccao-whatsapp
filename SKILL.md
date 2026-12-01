@@ -7,7 +7,7 @@ Funciona SÓ no Muse. Não existe versão para Codex.
 ## A regra do arroba
 
 - Use @ na frente para chamar a skill e qualquer comando.
-- Os comandos que funcionam são `@prospectar`, `@enviar`, `@responder`, `@mensagem`, `@status`, `@nichos`, `@leads`, `@planilha`, `@mais`, `@descartados`, `@resumo`, `@verificar` e `@help`.
+- Os comandos que funcionam são `@prospectar`, `@enviar`, `@responder`, `@automatizar`, `@mensagem`, `@status`, `@nichos`, `@leads`, `@planilha`, `@mais`, `@descartados`, `@resumo`, `@verificar` e `@help`.
 - Os comandos que não funcionam são `/prospectar`, `$prospectar`, `prospectar` sem @ e `quero prospectar` sem @.
 - Trate qualquer mensagem sem @ como mensagem normal e a skill não ativa sem o comando.
 
@@ -17,6 +17,7 @@ Funciona SÓ no Muse. Não existe versão para Codex.
 - Use `@prospectar` com o nicho, a cidade e o que o site precisa ter junto para pular a entrevista.
 - Use `@enviar` para mandar as saudações aos leads pela conta pessoal no WhatsApp Web.
 - Use `@responder` para monitorar as conversas e responder quem mandar mensagem.
+- Use `@automatizar` para rodar tudo em um comando só: criar a lista, conectar o WhatsApp Web e mandar as saudações sozinho, sem parar. Leia as regras completas em [automatizar](references/automatizar.md).
 - Use `@mensagem` para ver a mensagem de abordagem fixa da estratégia.
 - Use `@status` para ver o status do processo: quem já recebeu, quem respondeu, quem falta e o que está pendente.
 - Use `@nichos` para ver a lista dos 50 nichos e escolher um deles.
@@ -158,6 +159,7 @@ Funciona SÓ no Muse. Não existe versão para Codex.
   - 1 mensagem a cada 10 minutos, no máximo.
   - A saudação VARIA a cada pessoa: nunca o mesmo texto exato duas vezes. Exemplos: "Olá! Boa noite, tudo bem?", "Olá! Boa noite!! Tudo bem??", "Boa noite! Tudo bem?", "Olá, boa noite! Tudo certo por aí?", "Oi! Boa noite, tudo bem?", "Boa noite!! Tudo bem?".
   - Antes de mandar, verifique o PERFIL DO WHATSAPP do contato (painel "Dados do contato"): conta comercial, foto, descrição, categoria. Se o perfil não mostrar nada do local (perfil pessoal, sem foto, sem nome, sem descrição), NÃO envie e avise o usuário.
+  - SÓ MANDE PARA CONTA COMERCIAL: o perfil tem que ser a conta do estabelecimento. Perfil pessoal (foto de rosto de pessoa, selfie, sem nome do local, sem descrição do negócio) NÃO recebe mensagem, mesmo que o número seja o do lead. Se o perfil é de uma pessoa e não do local, pule o lead e avise o usuário.
   - Antes de mandar, verifique se o local tem site ou aplicativo COM pedido e pagamento online. Se tiver, NÃO envie e avise o usuário.
   - Trabalhe direto na lista de conversas do WhatsApp Web, clicando no nome do contato. NÃO use links wa.me ou api.whatsapp.com com número. Contato novo se acha buscando pelo NOME dentro do WhatsApp Web.
   - Envie primeiro só para os leads com WhatsApp confirmado (Sim), salvo se o usuário pedir outros.
@@ -166,8 +168,9 @@ Funciona SÓ no Muse. Não existe versão para Codex.
 
 ## Quando a lista acabar, crie uma nova sozinho
 
-- Quando a lista atual acabar (todos os leads abordados e as conversas encerradas ou respondidas), NÃO espere o usuário pedir: crie uma lista nova sozinho, com busca fresca no Maps, e continue o envio.
-- Escolha os nichos da lista nova por dois critérios: (1) o HORÁRIO — nichos do horário em que a busca vai rodar (de manhã: clínicas, dentistas, psicólogos, fisioterapia, imobiliárias, advocacia, contabilidade, arquitetos, farmácias, óticas, pet shops, lojas; depois das 15h e à noite: comidas, bares, salões, barbearias, academias); (2) o que faz mais sentido para o SISTEMA que o usuário vende — só nichos em que o site com sistema resolve um problema real do negócio.
+- Quando TERMINAR DE PROSPECTAR a lista atual (todas as saudações enviadas ou todos os leads pulados pela verificação), NÃO espere as respostas: crie uma lista nova sozinho e continue prospectando. Não interessa se alguém respondeu ou não — a lista nova não espera a resposta da lista velha.
+- Se alguém da lista anterior responder depois, o monitoramento (`@responder`) responde normalmente. Uma coisa não espera a outra: prospectar continua e responder continua, em paralelo.
+- Escolha os nichos da lista nova por dois critérios: (1) o HORÁRIO — nichos do horário em que a busca vai rodar (de manhã: clínicas, dentistas, psicólogos, fisioterapia, imobiliárias, advocacia, contabilidade, arquitetos, farmácias, óticas, pet shops, lojas; depois das 15h e à noite: lanchonetes, hamburguerias, pizzarias, bares, açaíterias, salões, barbearias, academias); (2) o que faz mais sentido para o SISTEMA que o usuário vende — só nichos em que o site com sistema resolve um problema real do negócio.
 - Avise o usuário no chat qual nicho e cidade a lista nova cobre, quantos leads ela tem e qual é o melhor lead, e siga o envio com as mesmas regras (1 a cada 10 min, saudação variada, verificação do perfil, bolinha verde).
 - A mensagem de abordagem MUDA por nicho: use a versão certa para cada nicho (pedido e pagamento para comidas, agendamento para serviços, catálogo para lojas, orçamento para profissionais). Nunca use a mensagem de um nicho em outro. Leia a tabela em [mensagem](references/mensagem.md).
 
