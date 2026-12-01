@@ -32,6 +32,12 @@
 - Se o lead confirmar que é o estabelecimento e mostrar interesse, leve a conversa para a abordagem da prévia.
 - Se o contato não for o estabelecimento, agradeça e encerre.
 
+## Se quem responder for um bot
+
+- Se a resposta for automática (bot de boas-vindas, cardápio, link de pedido, mensagem de atendimento automático), NÃO converse com o bot e NÃO faça pedido. Diga que quer falar com um funcionário ou atendente, por exemplo: "Olá! Teria como falar com um funcionário, por favor?"
+- Aguarde o humano responder. Só mande a abordagem da prévia depois que um HUMANO responder e mostrar abertura.
+- Se o lead tiver sistema (site ou aplicativo com pedido e pagamento online), não mande a abordagem mesmo se um humano responder: agradeça e encerre.
+
 ## Limites da conversa
 
 - Nunca prometa preço, prazo, nem envie prévia, arquivo ou link.

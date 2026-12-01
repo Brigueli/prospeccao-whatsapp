@@ -186,6 +186,7 @@ Funciona SÓ no Muse. Não existe versão para Codex.
   - Nunca prometa preço, prazo, nem envie prévia, arquivo ou link.
   - Pedido de ligação, reunião ou contato direto vai para o dono decidir: avise o usuário e não marque nada sozinho.
   - "Não tenho interesse" = agradecer e encerrar, sem insistir.
+  - Se quem responder for um BOT (resposta automática, mensagem de boas-vindas, cardápio, link de pedido): não converse com o bot e não faça pedido. Diga que quer falar com um funcionário ou atendente, por exemplo: "Olá! Teria como falar com um funcionário, por favor?" Aguarde o humano responder e só então mande a abordagem (e só se o lead não tiver sistema).
   - Se o lead confirmar que é o estabelecimento e mostrar interesse, leve a conversa para a abordagem da prévia. Se o contato não for o estabelecimento, agradeça e encerre.
 - O usuário pode assumir a conversa a qualquer momento no próprio celular ou navegador. Quando ele assumir, não mande mais nada naquela conversa até ele dizer.
 
