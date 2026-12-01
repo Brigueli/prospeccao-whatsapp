@@ -14,7 +14,7 @@
 
 ## Saudação variada
 
-- A saudação VARIA a cada pessoa. Nunca mande o mesmo texto exato duas vezes seguidas.
+- A saudação VARIA a cada pessoa DENTRO DA MESMA LISTA. Nunca mande o mesmo texto exato duas vezes na mesma rodada. Depois que TODAS as saudações da lista forem enviadas, a próxima lista pode copiar e reusar as mesmas saudações.
 - A saudação é curta, sem o nome da empresa e sem a abordagem. Exemplos:
   - "Olá! Boa noite, tudo bem?"
   - "Olá! Boa noite!! Tudo bem??"

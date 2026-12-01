@@ -157,7 +157,7 @@ Funciona SÓ no Muse. Não existe versão para Codex.
 - O `@enviar` manda as saudações pela conta pessoal do usuário no WhatsApp Web, com QR Code escaneado por ele. Leia as regras completas em [enviar](references/enviar.md).
 - Regras fixas do envio:
   - 1 mensagem a cada 10 minutos, no máximo.
-  - A saudação VARIA a cada pessoa: nunca o mesmo texto exato duas vezes. Exemplos: "Olá! Boa noite, tudo bem?", "Olá! Boa noite!! Tudo bem??", "Boa noite! Tudo bem?", "Olá, boa noite! Tudo certo por aí?", "Oi! Boa noite, tudo bem?", "Boa noite!! Tudo bem?".
+  - A saudação VARIA a cada pessoa DENTRO DA MESMA LISTA: nunca o mesmo texto exato duas vezes na mesma rodada. Depois que TODAS as saudações da lista forem enviadas, a próxima lista pode copiar e reusar as mesmas saudações. Exemplos: "Olá! Boa noite, tudo bem?", "Olá! Boa noite!! Tudo bem??", "Boa noite! Tudo bem?", "Olá, boa noite! Tudo certo por aí?", "Oi! Boa noite, tudo bem?", "Boa noite!! Tudo bem?".
   - Antes de mandar, verifique o PERFIL DO WHATSAPP do contato (painel "Dados do contato"): conta comercial, foto, descrição, categoria. Se o perfil não mostrar nada do local (perfil pessoal, sem foto, sem nome, sem descrição), NÃO envie e avise o usuário.
   - SÓ MANDE PARA CONTA COMERCIAL: o perfil tem que ser a conta do estabelecimento. Perfil pessoal (foto de rosto de pessoa, selfie, sem nome do local, sem descrição do negócio) NÃO recebe mensagem, mesmo que o número seja o do lead. Se o perfil é de uma pessoa e não do local, pule o lead e avise o usuário.
   - Antes de mandar, verifique se o local tem site ou aplicativo COM pedido e pagamento online. Se tiver, NÃO envie e avise o usuário.
