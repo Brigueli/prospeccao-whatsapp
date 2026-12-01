@@ -43,7 +43,7 @@
 
 - Trabalhe direto na lista de conversas do WhatsApp Web, clicando no nome do contato.
 - NÃO use links wa.me ou api.whatsapp.com com número.
-- Contato novo se acha buscando pelo NOME dentro do WhatsApp Web, sem colar número.
+- Contato novo se acha buscando pelo NOME dentro do WhatsApp Web, sem colar número. Se o contato NÃO aparecer na busca por nome (não é contato salvo e não tem conversa), abra o chat pelo campo "Número de telefone" DENTRO do próprio WhatsApp Web, na tela "Nova conversa" — nunca por link wa.me e nunca colando número fora do WhatsApp. Depois de abrir o chat, confira o perfil antes de mandar, como sempre.
 - Para responder quem mandou mensagem, use a lista de conversas e a bolinha verde. Leia [responder](responder.md).
 
 ## Regras de escrita
