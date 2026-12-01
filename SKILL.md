@@ -164,6 +164,13 @@ Funciona SÓ no Muse. Não existe versão para Codex.
 - Aviso honesto que o usuário já aceitou: envio frio pela conta pessoal pode levar a bloqueio do número. O ritmo de 1 a cada 10 minutos e a saudação variada diminuem o risco, mas não eliminam. O usuário dispensou a regra da API oficial do WhatsApp Business para o envio dele e assumiu o risco.
 - A API oficial do WhatsApp Business continua sendo a opção segura para volume maior. Leia as regras em [automatizar](references/automatizar.md) se o usuário quiser migrar o envio para lá.
 
+## Quando a lista acabar, crie uma nova sozinho
+
+- Quando a lista atual acabar (todos os leads abordados e as conversas encerradas ou respondidas), NÃO espere o usuário pedir: crie uma lista nova sozinho, com busca fresca no Maps, e continue o envio.
+- Escolha os nichos da lista nova por dois critérios: (1) o HORÁRIO — nichos do horário em que a busca vai rodar (de manhã: clínicas, dentistas, psicólogos, fisioterapia, imobiliárias, advocacia, contabilidade, arquitetos, farmácias, óticas, pet shops, lojas; depois das 15h e à noite: comidas, bares, salões, barbearias, academias); (2) o que faz mais sentido para o SISTEMA que o usuário vende — só nichos em que o site com sistema resolve um problema real do negócio.
+- Avise o usuário no chat qual nicho e cidade a lista nova cobre, quantos leads ela tem e qual é o melhor lead, e siga o envio com as mesmas regras (1 a cada 10 min, saudação variada, verificação do perfil, bolinha verde).
+- A mensagem de abordagem MUDA por nicho: use a versão certa para cada nicho (pedido e pagamento para comidas, agendamento para serviços, catálogo para lojas, orçamento para profissionais). Nunca use a mensagem de um nicho em outro. Leia a tabela em [mensagem](references/mensagem.md).
+
 ## Responder quem mandar mensagem
 
 - O `@responder` monitora a lista de conversas do WhatsApp Web e responde quem mandar mensagem. Leia as regras completas em [responder](references/responder.md).
